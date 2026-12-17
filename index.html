@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maheen Nawaz Rana – Personal CV</title>
+<meta name="description" content="Personal CV of Maheen Nawaz Rana, Artificial Intelligence Systems student at Vilnius Tech.">
+<style>
+  :root{
+    --bg:#0f172a; --card:#1e293b; --card2:#273449; --text:#e2e8f0; --muted:#a5b4c8;
+    --accent:#38bdf8; --accent2:#818cf8; --radius:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
+    background:var(--bg); color:var(--text); line-height:1.65; font-size:17px;
+  }
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px}
+
+  /* ---------- header ---------- */
+  header{
+    background:linear-gradient(135deg,#0ea5e9 0%,#6366f1 100%);
+    padding:56px 0 90px; color:#fff;
+  }
+  .hero{display:flex;gap:34px;align-items:center;flex-wrap:wrap}
+  .photo{
+    width:200px;height:200px;border-radius:50%;object-fit:cover;flex:none;
+    border:5px solid rgba(255,255,255,.9); box-shadow:0 10px 30px rgba(0,0,0,.35);
+    background:#cbd5e1;
+  }
+  .photo-missing{
+    width:200px;height:200px;border-radius:50%;flex:none;display:none;
+    align-items:center;justify-content:center;text-align:center;font-size:14px;
+    background:rgba(255,255,255,.2);border:3px dashed #fff;padding:20px;
+  }
+  .hero h1{font-size:2.5rem;line-height:1.15;margin-bottom:6px}
+  .hero .role{font-size:1.2rem;opacity:.95}
+  .hero .tag{margin-top:14px;display:inline-block;background:rgba(255,255,255,.18);
+    padding:5px 14px;border-radius:999px;font-size:.9rem}
+
+  /* ---------- sections ---------- */
+  main{margin-top:-50px}
+  section{
+    background:var(--card);border-radius:var(--radius);padding:30px 32px;margin-bottom:24px;
+    box-shadow:0 8px 24px rgba(0,0,0,.25);
+  }
+  h2{font-size:1.35rem;margin-bottom:16px;display:flex;align-items:center;gap:10px}
+  h2::before{content:"";width:6px;height:24px;border-radius:3px;
+    background:linear-gradient(var(--accent),var(--accent2))}
+
+  /* skills */
+  .skills{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
+  .skills li{
+    background:var(--card2);border:1px solid #3b4a63;padding:8px 16px;border-radius:999px;
+    font-weight:600;font-size:.95rem;
+  }
+  .skills li small{color:var(--muted);font-weight:400;margin-left:4px}
+
+  /* education */
+  .edu{display:grid;gap:16px}
+  .edu-item{background:var(--card2);border-radius:12px;padding:18px 20px;border-left:5px solid var(--accent2)}
+  .edu-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .edu-item h3{font-size:1.08rem}
+  .edu-date{color:var(--accent);font-size:.92rem;font-weight:600}
+  .edu-sub{color:var(--muted);font-size:.97rem;margin:2px 0 8px}
+  .edu-item p{font-size:.95rem;color:var(--text);margin-top:6px}
+  .edu-item p b{color:var(--accent)}
+  .grade{display:inline-block;margin-top:8px;background:#0b3a53;color:#7dd3fc;
+    padding:2px 12px;border-radius:999px;font-size:.88rem;font-weight:600}
+
+  /* highlights */
+  .highlights{display:grid;gap:16px}
+  .hl{background:var(--card2);border-left:5px solid var(--accent);border-radius:12px;padding:18px 20px}
+  .hl h3{font-size:1.08rem;margin-bottom:4px}
+  .hl p{color:var(--muted);font-size:.97rem}
+
+  /* contact */
+  .contact{list-style:none;display:grid;gap:10px}
+  .contact li{display:flex;gap:12px;align-items:center}
+  .contact .label{min-width:90px;color:var(--muted);font-size:.9rem;text-transform:uppercase;letter-spacing:.06em}
+
+  footer{text-align:center;color:var(--muted);font-size:.85rem;padding:10px 0 40px}
+
+  @media (max-width:600px){
+    .hero{justify-content:center;text-align:center}
+    .hero h1{font-size:2rem}
+    section{padding:24px 20px}
+    .contact li{flex-direction:column;align-items:flex-start;gap:0}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hero">
+    <!-- Photo: save the classroom photo next to this file as photo.jpg -->
+    <img class="photo" src="photo.jpg" alt="Photo of Maheen Nawaz Rana in the laboratory classroom"
+         onerror="this.style.display='none';document.getElementById('nophoto').style.display='flex'">
+    <div id="nophoto" class="photo-missing">Add your photo as<br><b>photo.jpg</b></div>
+    <div>
+      <h1>Maheen Nawaz Rana</h1>
+      <div class="role">Artificial Intelligence Systems Student</div>
+      <span class="tag">Vilnius Gediminas Technical University · Vilnius, Lithuania</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="summary">
+    <h2>About me</h2>
+    <p>I am a first-year Artificial Intelligence Systems student at Vilnius Tech. I completed my pre-university studies in Computer Science and Mathematics in Lahore, Pakistan, and moved to Lithuania to study AI. I enjoy programming in C, C++ and Python, and I build my skills through lab work and personal projects. Outside class I am joining the university volleyball and badminton teams, and I plan to get involved with ESN and Erasmus+ after my first semester.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul class="skills">
+      <li>C</li>
+      <li>C++ <small>intermediate</small></li>
+      <li>Python <small>learning</small></li>
+      <li>MATLAB</li>
+      <li>VS Code</li>
+      <li>Jupyter Notebook</li>
+      <li>English <small>C1</small></li>
+      <li>German <small>learning</small></li>
+    </ul>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="edu">
+
+      <div class="edu-item">
+        <div class="edu-top">
+          <h3>Vilnius Gediminas Technical University (Vilnius Tech)</h3>
+          <span class="edu-date">Sep 2026 – Sep 2030</span>
+        </div>
+        <div class="edu-sub">Artificial Intelligence Systems · Vilnius, Lithuania</div>
+        <p><b>Semester 1:</b> Fundamentals of AI, Informatics Engineering, Computer Engineering and Graphics, Procedural Programming, Linear Algebra and Differential Calculus, English, Philosophy.</p>
+        <p><b>Semester 2 (upcoming):</b> Electrical Engineering, Computer Architecture, Integrals, Differential Equations and Series, Discrete Mathematics, Object-Oriented Programming (with coursework), Specialty English Language.</p>
+      </div>
+
+      <div class="edu-item">
+        <div class="edu-top">
+          <h3>Uniquely Group of Institutions</h3>
+          <span class="edu-date">2022 – 2024</span>
+        </div>
+        <div class="edu-sub">Lahore, Pakistan</div>
+        <p>Physics, Chemistry, Computer Science, Mathematics.</p>
+        <span class="grade">88.5%</span>
+      </div>
+
+      <div class="edu-item">
+        <div class="edu-top">
+          <h3>Intermediate in Computer Science (ICS)</h3>
+        </div>
+        <div class="edu-sub">Pakistan</div>
+        <p>Computer Science, Mathematics and Statistics.</p>
+        <span class="grade">75%</span>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="highlights">
+    <h2>Highlights</h2>
+    <div class="highlights">
+      <div class="hl">
+        <h3>90 C++ lab programs</h3>
+        <p>Completed around 90 programming exercises in C++ during university lab work, strengthening my problem-solving and procedural programming skills.</p>
+      </div>
+      <div class="hl">
+        <h3>Core Charger – original Windows game</h3>
+        <p>Designed and built, with AI assistance, a finite logic game packaged as a standalone Windows .exe: an autonomously moving orb that the player guides indirectly by placing bumpers.</p>
+      </div>
+      <div class="hl">
+        <h3>First game in Python</h3>
+        <p>Built a basic game in Python while learning the language, using VS Code and Jupyter Notebook.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <ul class="contact">
+      <li><span class="label">Email</span><a href="mailto:maheennrana07@gmail.com">maheennrana07@gmail.com</a></li>
+      <li><span class="label">Location</span><span>Vilnius, Lithuania</span></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>© 2026 Maheen Nawaz Rana · Created with AI assistance</footer>
+
+</body>
+</html>
